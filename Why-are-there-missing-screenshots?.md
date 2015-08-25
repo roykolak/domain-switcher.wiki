@@ -3,4 +3,4 @@ Each time your active tab changes, for example when you navigate to a new site o
 
 *When first installed, Domain Switcher can't take screenshots of all your tabs that are currently open. However as you switch between your active tabs and visit new sites, screenshots will be taken and stored.*
 
-**This means that as you browse and use Domain Switcher, you will see less and less empty screenshots.**
+**This means that as you browse and use Domain Switcher, you will see less and less empty screenshots until you see none. It's a temporary problem!**
